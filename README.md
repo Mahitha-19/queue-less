@@ -107,7 +107,6 @@ MySQL is used to maintain:
 - Real-time queue updates using WebSockets.
 - SMS-based OTP delivery.
 - Patient notifications for upcoming consultations.
-- Improved waiting time prediction using historical consultation data.
 - Cloud deployment for public accessibility.
 
 ## 💡 Project Outcome
